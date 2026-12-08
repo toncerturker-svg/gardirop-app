@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    border-color: #262626;
+    box-shadow: none !important;
+  }
+
+  html,
+  body {
+    background-color: #0D0D0D;
+    color: #EDEDED;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  input,
+  select,
+  textarea {
+    background-color: #0D0D0D;
+    color: #EDEDED;
+    border-radius: 0px;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #EDEDED;
+  }
+
+  /* İnce editoryal kaydırma çubuğu */
+  ::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0D0D0D;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262626;
+  }
+}
+
+@layer utilities {
+  .tech-label {
+    font-size: 10px;
+    line-height: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+  }
+
+  .num-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Lookbook PDF Yazdırma Görünümü */
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #0D0D0D !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border: 1px solid #D4D4D4 !important;
+    background: #FAFAFA !important;
+    color: #0D0D0D !important;
+  }
+}
